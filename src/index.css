@@ -1,0 +1,83 @@
+@import "@fontsource-variable/bodoni-moda/opsz.css";
+@import "@fontsource-variable/hanken-grotesk/wght.css";
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Soft Pink Minimalist — tokens
+   blush   #FBEAF1  fundo de seção rosado
+   petal   #FFF9FC  branco suave (off-white)
+   pastel  #F8C8DC  rosa pastel (preenchimentos, chips)
+   rose    #F2A7C6  rosa claro (linhas, detalhes)
+   dusty   #D77A9B  rosa queimado (acento principal)
+   magenta #C94F85  magenta (estados ativos, foco)
+   berry   #9E3466  magenta escurecido, só para texto de link (contraste AA)
+   ink     #2E2830  grafite (texto)
+   ------------------------------------------------------------------ */
+@theme {
+  --color-blush: #fbeaf1;
+  --color-petal: #fff9fc;
+  --color-pastel: #f8c8dc;
+  --color-rose: #f2a7c6;
+  --color-dusty: #d77a9b;
+  --color-magenta: #c94f85;
+  --color-berry: #9e3466;
+  --color-ink: #2e2830;
+  --color-ink-soft: #5d5460;
+  --color-line: #efd3df;
+
+  --font-display: "Bodoni Moda Variable", "Didot", "Bodoni 72", Georgia, serif;
+  --font-sans: "Hanken Grotesk Variable", "Helvetica Neue", Arial, sans-serif;
+
+  --shadow-soft: 0 1px 2px rgb(158 52 102 / 0.05), 0 12px 32px -12px rgb(158 52 102 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(158 52 102 / 0.06), 0 22px 48px -16px rgb(158 52 102 / 0.28);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-petal font-sans text-ink antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  ::selection {
+    background: var(--color-pastel);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-magenta);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Grade de pontos discreta usada como "papel milimetrado" de engenharia */
+.dot-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgb(215 122 155 / 0.22) 1px, transparent 0);
+  background-size: 22px 22px;
+}

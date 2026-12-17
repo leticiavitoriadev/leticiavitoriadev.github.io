@@ -1,0 +1,2 @@
+Coloque aqui o seu currículo em PDF com o nome "curriculo.pdf"
+e preencha `resumeUrl: "curriculo.pdf"` em src/data/profile.ts.
