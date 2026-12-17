@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Star, RefreshCw, SlidersHorizontal, Sparkles } from "lucide-react";
+import { Star, SlidersHorizontal, Sparkles } from "lucide-react";
 import { profile } from "../data/profile";
 import { featuredRepos, hiddenRepos, manualProjects } from "../data/projects";
 import { useGitHubRepos } from "../hooks/useGitHubRepos";
@@ -210,7 +210,7 @@ export function ProjectsSection() {
   const params = typeof window !== "undefined" ? new URLSearchParams(window.location.search) : null;
   // `?github=usuario` permite testar a integração sem editar o código.
   const username = params?.get("github") || profile.githubUsername;
-  const { state, retry } = useGitHubRepos(username);
+  const { state } = useGitHubRepos(username);
   const [filter, setFilter] = useState<string>("Todos");
 
   const items = useMemo(() => buildItems(state.status === "ready" ? state.repos : []), [state]);
@@ -313,7 +313,7 @@ export function ProjectsSection() {
       )}
 
       {/* repositórios do GitHub */}
-      {state.status !== "idle" && (
+      {(state.status === "loading" || state.status === "ready") && (
         <div>
           <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
             <h3 className="flex items-center gap-2 font-sans text-base font-semibold text-ink">
@@ -332,28 +332,6 @@ export function ProjectsSection() {
               <SkeletonCard />
               <SkeletonCard />
               <SkeletonCard />
-            </div>
-          )}
-
-          {state.status === "error" && (
-            <div role="alert" className="flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-blush p-6 ring-1 ring-line">
-              <p className="text-ink">{state.message}</p>
-              <div className="flex flex-wrap gap-2">
-              {githubProfile && (
-                <ButtonLink href={githubProfile} external variant="secondary" className="!px-4 !py-2.5 text-sm">
-                  <GitHubIcon size={15} />
-                  Abrir perfil no GitHub
-                </ButtonLink>
-              )}
-              <button
-                type="button"
-                onClick={retry}
-                className="inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2.5 text-sm font-semibold text-petal transition-colors hover:bg-berry"
-              >
-                <RefreshCw size={15} aria-hidden="true" />
-                Tentar de novo
-              </button>
-              </div>
             </div>
           )}
 

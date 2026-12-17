@@ -14,6 +14,19 @@ npm run build:single # gera dist-single/index.html, um arquivo único com tudo e
 
 Requer Node 20 ou mais recente.
 
+## Publicação (GitHub Pages)
+
+O arquivo `.github/workflows/deploy.yml` compila e publica o site a cada `git push` na branch `main`.
+Para atualizar o site depois de editar algo:
+
+```powershell
+git add .
+git commit -m "Atualiza portfólio"
+git push
+```
+
+Em 1 a 3 minutos a nova versão aparece em https://leticiavitoriadev.github.io.
+
 ## Onde editar o conteúdo
 
 Todo o conteúdo fica em `src/data/`, separado dos componentes:
@@ -37,6 +50,14 @@ Todo o conteúdo fica em `src/data/`, separado dos componentes:
 - [ ] Datas (`period`) em `experience.ts` e `education.ts`, se quiser exibi-las
 
 Enquanto um link estiver vazio, o botão correspondente aparece desativado: o site nunca mostra um link quebrado nem informação inventada.
+
+## Foto
+
+O retrato fica em `src/assets/leticia.jpg` (proporção 4:5). Para trocar, substitua o arquivo.
+
+## Banner do LinkedIn
+
+`extras/banner-linkedin/banner.html` é a fonte do banner (1584 × 396 px, o tamanho recomendado pelo LinkedIn). Abra no navegador para editar e exporte uma captura do tamanho exato.
 
 ## Integração com o GitHub
 

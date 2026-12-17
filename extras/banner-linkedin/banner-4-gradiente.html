@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Banner 4 — Gradiente</title>
+<link rel="stylesheet" href="comum.css">
+<style>
+html,body{width:1584px;height:396px}
+body{background:linear-gradient(100deg,#B8457A 0%,#C94F85 34%,#D77A9B 68%,#F2A7C6 100%);color:var(--petal)}
+.dots{background-image:radial-gradient(circle at 1px 1px,rgb(255 249 252/.18) 1px,transparent 0)}
+.main{position:absolute;left:440px;top:96px}
+.box .c{color:var(--petal)}
+.box .dash{border-color:rgb(255 249 252/.45)}
+.label{background:var(--petal);color:var(--berry)}
+h1{font-size:70px;white-space:nowrap}
+.roles{margin-top:24px;font-size:24px;color:rgb(255 249 252/.92);white-space:nowrap}
+.roles b{font-weight:600;color:var(--petal)}
+.sep{color:var(--pastel)}
+/* faixa de pixels: o "seam" do projeto de seam carving */
+.grid{position:absolute;right:48px;top:46px;display:grid;grid-template-columns:repeat(9,26px);gap:5px}
+.grid i{width:26px;height:26px;border-radius:5px;background:rgb(255 249 252/.28)}
+.grid i.s{background:var(--petal)}
+.grid i.m{background:rgb(255 249 252/.5)}
+</style></head><body>
+<div class="dots"></div>
+<div class="grid" id="g"></div>
+
+<div class="main">
+  <div class="box serif"><span class="label">engenheira em formação</span>{{CORNERS}}<h1>Letícia Vitória Souza</h1></div>
+  <p class="roles"><b>Engenharia de Computação, IFPB</b><span class="sep">/</span>Full Stack<span class="sep">/</span>Visão Computacional</p>
+</div>
+<script>
+  const seam=[4,4,5,5,4,3,3,4,4,5];
+  const g=document.getElementById('g');
+  g.innerHTML=seam.map((c,r)=>Array.from({length:9},(_,x)=>`<i class="${x===c?'s':((r*7+x*3)%5>2?'m':'')}"></i>`).join('')).join('');
+</script>
+</body></html>

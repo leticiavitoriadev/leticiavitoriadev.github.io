@@ -70,6 +70,8 @@ export interface Publication {
   title: string;
   authors: string;
   event: string;
+  /** Trilha ou seção do evento (opcional). */
+  track?: string;
   year: number;
   url: string;
 }

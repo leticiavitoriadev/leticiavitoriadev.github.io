@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Post Instagram — Portfólio</title>
+<link rel="stylesheet" href="comum.css">
+<style>
+html,body{width:1080px;height:1350px}
+body{background:var(--blush)}
+.dots{-webkit-mask-image:linear-gradient(180deg,black 0,transparent 70%)}
+.glow{right:-220px;top:-240px;width:760px;height:760px}
+.glow.b{left:-260px;right:auto;top:auto;bottom:-320px;width:760px;height:760px;opacity:.8}
+.top{position:absolute;left:84px;right:84px;top:80px;display:flex;justify-content:space-between;align-items:center;font-size:24px;font-weight:600;color:var(--berry)}
+.top span:last-child{color:var(--soft);font-weight:500}
+h2{position:absolute;left:84px;top:150px;font-size:112px;line-height:.98}
+.photo{position:absolute;right:84px;top:420px;width:430px}
+.photo .line{position:absolute;inset:0;transform:translate(18px,18px);border:1.5px solid rgb(215 122 155/.6);border-radius:999px 999px 30px 30px}
+.photo .frame{position:relative;overflow:hidden;border-radius:999px 999px 30px 30px;box-shadow:var(--shadow);outline:8px solid var(--petal)}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.side{position:absolute;left:84px;top:470px;width:440px}
+.side ul{list-style:none;display:grid;gap:0}
+.side li{display:flex;align-items:baseline;gap:16px;padding:20px 0;border-top:1px solid var(--rose);font-size:27px;font-weight:500}
+.side li:last-child{border-bottom:1px solid var(--rose)}
+.side li i{width:9px;height:9px;background:var(--dusty);transform:rotate(45deg) translateY(-3px);flex:none}
+.side p{margin-top:28px;font-size:23px;line-height:1.5;color:var(--soft)}
+.name{position:absolute;left:84px;bottom:180px;font-size:76px}
+.roles{position:absolute;left:84px;bottom:128px;font-size:26px;color:var(--soft)}
+.roles b{color:var(--ink);font-weight:600}
+.cta{position:absolute;left:84px;bottom:52px;display:flex;gap:14px;align-items:center}
+.cta span{background:var(--ink);color:var(--petal);font-weight:600;font-size:24px;padding:14px 26px;border-radius:999px}
+.cta em{font-style:normal;font-size:22px;color:var(--berry);font-weight:600}
+</style></head><body>
+<div class="dots"></div><div class="glow"></div><div class="glow b"></div>
+
+<div class="top"><span>@codewithleticia</span><span>Engenharia de Computação, IFPB</span></div>
+
+<h2 class="serif">Conheça meu<br>portfólio</h2>
+
+<div class="side">
+  <ul>
+    <li><i></i>Projetos e repositórios</li>
+    <li><i></i>Experiência no ASSERT</li>
+    <li><i></i>Artigos no SBGames 2025</li>
+    <li><i></i>Habilidades e contato</li>
+  </ul>
+  <p>Visão computacional, FPGA, sistemas embarcados e desenvolvimento web, tudo em um só lugar.</p>
+</div>
+
+<figure class="photo">
+  <span class="line"></span>
+  <div class="frame"><img src="foto.jpg" alt="Retrato de Letícia Vitória Souza"></div>
+</figure>
+
+<div class="name"><div class="box serif"><span class="label" style="font-size:20px">engenheira em formação</span>{{CORNERS}}Letícia Vitória Souza</div></div>
+<p class="roles"><b>Desenvolvedora Full Stack</b><span class="sep">/</span>Visão Computacional</p>
+<div class="cta"><span>Link na bio</span><em>github.com/leticiavitoriadev</em></div>
+</body></html>

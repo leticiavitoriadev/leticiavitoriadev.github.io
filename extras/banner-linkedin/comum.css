@@ -1,0 +1,24 @@
+/* Base visual comum às artes — mesmos tokens do portfólio */
+@font-face{font-family:Bodoni;src:url(bodoni.woff2) format("woff2");font-weight:400 900}
+@font-face{font-family:Hanken;src:url(hanken.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:Mono;src:url(mono.woff2) format("woff2");font-weight:500}
+:root{--blush:#FBEAF1;--petal:#FFF9FC;--pastel:#F8C8DC;--rose:#F2A7C6;--dusty:#D77A9B;--magenta:#C94F85;--berry:#9E3466;--ink:#2E2830;--soft:#5D5460;--line:#EFD3DF;
+  --shadow:0 1px 2px rgb(158 52 102/.05),0 22px 48px -16px rgb(158 52 102/.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow:hidden}
+body{position:relative;font-family:Hanken,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.serif{font-family:Bodoni,serif;font-variation-settings:"opsz" 14;font-weight:500;letter-spacing:-.02em;line-height:1}
+.dots{position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgb(215 122 155/.22) 1px,transparent 0);background-size:22px 22px}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(circle,var(--pastel) 0%,transparent 66%)}
+
+/* caixa de detecção */
+.box{position:relative;display:inline-block;padding:.17em .33em .21em}
+.box .dash{position:absolute;inset:11px;border:1px dashed rgb(215 122 155/.5);border-radius:3px}
+.box .c{position:absolute;width:30px;height:30px;color:var(--magenta)}
+.box .c path{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+.tl{left:0;top:0}.tr{right:0;top:0}.bl{left:0;bottom:0}.br{right:0;bottom:0}
+.label{position:absolute;left:0;bottom:100%;margin-bottom:2px;background:var(--magenta);color:var(--petal);font-family:Hanken,sans-serif;font-weight:600;font-size:17px;letter-spacing:0;line-height:1.2;padding:5px 11px;border-radius:7px 7px 7px 0;white-space:nowrap}
+
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--petal);border:1px solid var(--line);border-radius:9px;padding:7px 14px;font-size:18px;font-weight:500;white-space:nowrap}
+.sep{color:var(--dusty);margin:0 12px}

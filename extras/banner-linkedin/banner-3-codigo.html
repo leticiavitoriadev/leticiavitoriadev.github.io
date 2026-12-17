@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Banner 3 — Código</title>
+<link rel="stylesheet" href="comum.css">
+<style>
+html,body{width:1584px;height:396px}
+body{background:var(--blush)}
+.dots{-webkit-mask-image:linear-gradient(90deg,transparent 0,black 30%)}
+.glow{left:-140px;bottom:-300px;width:620px;height:620px}
+.main{position:absolute;left:440px;top:70px}
+h1{font-size:68px;line-height:1.02}
+.roles{margin-top:22px;font-size:22px;color:var(--soft);line-height:1.5}
+.roles b{color:var(--ink);font-weight:600}
+.code{position:absolute;right:64px;top:50px;width:640px;background:var(--petal);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.bar{display:flex;align-items:center;gap:7px;padding:13px 18px;border-bottom:1px solid var(--line)}
+.bar i{width:11px;height:11px;border-radius:50%;display:block}
+.bar span{margin-left:10px;font-family:Mono,monospace;font-size:14px;color:var(--soft)}
+pre{font-family:Mono,monospace;font-size:17px;line-height:1.65;padding:16px 24px 20px;color:var(--ink);white-space:pre}
+.k{color:var(--berry)} .s{color:#B0477A} .p{color:var(--soft)} .cm{color:var(--dusty)}
+</style></head><body>
+<div class="dots"></div><div class="glow"></div>
+
+<div class="main">
+  <h1 class="serif">Letícia<br>Vitória Souza</h1>
+  <p class="roles"><b>Engenharia de Computação, IFPB</b><br>Full Stack e Visão Computacional</p>
+</div>
+
+<div class="code">
+  <div class="bar"><i style="background:#C94F85"></i><i style="background:#D77A9B"></i><i style="background:#F2A7C6"></i><span>perfil.py</span></div>
+<pre><span class="k">perfil</span> <span class="p">=</span> <span class="p">{</span>
+    <span class="s">"curso"</span><span class="p">:</span> <span class="s">"Engenharia de Computação"</span><span class="p">,</span>
+    <span class="s">"laboratorio"</span><span class="p">:</span> <span class="s">"ASSERT"</span><span class="p">,</span>
+    <span class="s">"atuacao"</span><span class="p">:</span> <span class="p">[</span><span class="s">"Full Stack"</span><span class="p">,</span> <span class="s">"Visão Computacional"</span><span class="p">],</span>
+    <span class="s">"stack"</span><span class="p">:</span> <span class="p">[</span><span class="s">"Python"</span><span class="p">,</span> <span class="s">"OpenCV"</span><span class="p">,</span> <span class="s">"YOLO"</span><span class="p">],</span>
+<span class="p">}</span>  <span class="cm"># github.com/leticiavitoriadev</span></pre>
+</div>
+</body></html>

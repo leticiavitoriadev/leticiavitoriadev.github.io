@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Banner 2 — Projetos</title>
+<link rel="stylesheet" href="comum.css">
+<style>
+html,body{width:1584px;height:396px}
+body{background:var(--petal)}
+.band{position:absolute;left:0;top:0;bottom:0;width:430px;background:var(--blush)}
+.band .dots{-webkit-mask-image:linear-gradient(180deg,black,transparent)}
+.main{position:absolute;left:480px;top:92px}
+h1{font-size:52px;white-space:nowrap}
+.tag{margin-top:24px;font-size:22px;color:var(--soft);max-width:500px;line-height:1.45}
+.tag b{color:var(--ink);font-weight:600}
+.cards{position:absolute;right:60px;top:62px;display:flex;gap:14px}
+.card{width:138px;background:var(--petal);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
+.card svg{display:block;width:138px;height:138px;background:var(--blush)}
+.card p{padding:12px 14px 14px;font-size:16px;font-weight:600;line-height:1.25}
+.card small{display:block;font-weight:500;color:var(--soft);font-size:14px;margin-top:3px}
+.foot{position:absolute;left:480px;bottom:40px;font-size:17px;color:var(--berry);font-weight:600}
+</style></head><body>
+<div class="band"><div class="dots"></div></div>
+
+<div class="main">
+  <div class="box serif"><span class="label">engenheira em formação</span>{{CORNERS}}<h1>Letícia Vitória Souza</h1></div>
+  <p class="tag"><b>Engenharia de Computação, IFPB.</b> Do código da interface ao sinal no pino do microcontrolador.</p>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <svg viewBox="0 0 150 150" aria-hidden="true">
+      <rect x="30" y="44" width="56" height="70" rx="9" fill="#FFF9FC" stroke="#F2A7C6"/>
+      <circle cx="58" cy="70" r="12" fill="#F2A7C6"/>
+      <rect x="22" y="36" width="72" height="86" fill="none" stroke="#C94F85" stroke-width="2.5"/>
+      <rect x="22" y="23" width="44" height="13" fill="#C94F85"/>
+      <rect x="96" y="70" width="36" height="46" rx="18" fill="#FFF9FC" stroke="#F2A7C6"/>
+      <rect x="90" y="64" width="48" height="58" fill="none" stroke="#D77A9B" stroke-width="2" stroke-dasharray="5 3"/>
+    </svg>
+    <p>Visão computacional<small>Python, OpenCV, YOLO</small></p>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 150 150" aria-hidden="true">
+      <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#D77A9B"/></marker></defs>
+      <g stroke="#D77A9B" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M46 66 Q60 48 70 46"/><path d="M46 84 Q60 102 70 104"/><path d="M92 48 Q106 54 112 66"/><path d="M92 102 Q106 96 112 84"/></g>
+      <circle cx="32" cy="75" r="16" fill="#FFF9FC" stroke="#F2A7C6" stroke-width="2"/><text x="32" y="80" font-family="Hanken" font-size="12" font-weight="700" text-anchor="middle" fill="#2E2830">S0</text>
+      <circle cx="80" cy="42" r="15" fill="#FFF9FC" stroke="#F2A7C6" stroke-width="2"/><text x="80" y="47" font-family="Hanken" font-size="12" font-weight="700" text-anchor="middle" fill="#2E2830">S1</text>
+      <circle cx="80" cy="108" r="15" fill="#FFF9FC" stroke="#F2A7C6" stroke-width="2"/><text x="80" y="113" font-family="Hanken" font-size="12" font-weight="700" text-anchor="middle" fill="#2E2830">S2</text>
+      <circle cx="122" cy="75" r="16" fill="#C94F85"/><text x="122" y="80" font-family="Hanken" font-size="12" font-weight="700" text-anchor="middle" fill="#FFF9FC">OK</text>
+    </svg>
+    <p>FPGA e Verilog<small>Máquinas de estados</small></p>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 150 150" aria-hidden="true">
+      <rect x="38" y="38" width="74" height="74" rx="7" fill="#2E2830"/>
+      <circle cx="49" cy="49" r="3.5" fill="#F2A7C6"/>
+      <text x="75" y="80" font-family="Hanken" font-size="13" font-weight="700" text-anchor="middle" fill="#F8C8DC">STM32</text>
+      <g fill="#D77A9B">
+        <rect x="46" y="28" width="5" height="10" rx="1"/><rect x="58" y="28" width="5" height="10" rx="1"/><rect x="70" y="28" width="5" height="10" rx="1"/><rect x="82" y="28" width="5" height="10" rx="1"/><rect x="94" y="28" width="5" height="10" rx="1"/>
+        <rect x="46" y="112" width="5" height="10" rx="1"/><rect x="58" y="112" width="5" height="10" rx="1"/><rect x="70" y="112" width="5" height="10" rx="1"/><rect x="82" y="112" width="5" height="10" rx="1"/><rect x="94" y="112" width="5" height="10" rx="1"/>
+        <rect x="28" y="50" width="10" height="5" rx="1"/><rect x="28" y="64" width="10" height="5" rx="1"/><rect x="28" y="78" width="10" height="5" rx="1"/><rect x="28" y="92" width="10" height="5" rx="1"/>
+        <rect x="112" y="50" width="10" height="5" rx="1"/><rect x="112" y="64" width="10" height="5" rx="1"/><rect x="112" y="78" width="10" height="5" rx="1"/><rect x="112" y="92" width="10" height="5" rx="1"/>
+      </g>
+    </svg>
+    <p>Sistemas embarcados<small>STM32CubeIDE</small></p>
+  </div>
+</div>
+
+<p class="foot">github.com/leticiavitoriadev</p>
+</body></html>

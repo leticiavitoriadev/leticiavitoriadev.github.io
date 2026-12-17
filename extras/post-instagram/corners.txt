@@ -1,0 +1,1 @@
+<span class="dash"></span><svg class="c tl" viewBox="0 0 32 32"><path d="M2 30V2h28"/></svg><svg class="c tr" viewBox="0 0 32 32"><path d="M2 2h28v28"/></svg><svg class="c bl" viewBox="0 0 32 32"><path d="M2 2v28h28"/></svg><svg class="c br" viewBox="0 0 32 32"><path d="M30 2v28H2"/></svg>

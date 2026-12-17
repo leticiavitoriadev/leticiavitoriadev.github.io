@@ -52,11 +52,14 @@
     outline-offset: 3px;
     border-radius: 6px;
   }
+  /* Tamanho óptico fixo: no automático, o Bodoni afina tanto os traços
+     finos em tamanhos grandes que o travessão do "t" quase desaparece. */
   h1,
   h2,
-  h3 {
+  h3,
+  .font-display {
     font-family: var(--font-display);
-    font-optical-sizing: auto;
+    font-variation-settings: "opsz" 14;
     text-wrap: balance;
   }
   p {

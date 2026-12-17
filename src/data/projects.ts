@@ -82,4 +82,5 @@ export const featuredRepos: string[] = [];
 export const hiddenRepos: string[] = [
   "leticiavitoriadev", // README do perfil
   "img", // repositório de imagens
+  "leticiavitoriadev.github.io", // o próprio site publicado
 ];
